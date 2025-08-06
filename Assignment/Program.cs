@@ -86,6 +86,7 @@ namespace Demo
 
             #endregion
 
+
             #region Interface
 
             //IType refType;
@@ -110,6 +111,7 @@ namespace Demo
 
             #endregion
 
+
             #region Example 1
 
             //TypeA TY = new TypeA();
@@ -122,6 +124,7 @@ namespace Demo
 
 
             #endregion
+
 
             #region Example 2
 
@@ -163,6 +166,7 @@ namespace Demo
 
 
             #endregion
+
 
             #region Shallow Copy And Deep Copy
 
@@ -319,6 +323,7 @@ namespace Demo
 
             #endregion
 
+
             #region IClonable
             //Employee Em01 = new Employee() { Id = 10, Name = "Youssef", Salary = 50000 };
             //Employee Em02 = new Employee() { Id = 20, Name = "Eman", Salary = 5000 };
@@ -341,6 +346,7 @@ namespace Demo
             //};
 
             #endregion
+
 
             #region IComparable
 
